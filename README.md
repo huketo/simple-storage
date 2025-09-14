@@ -8,7 +8,7 @@
 ## 레포지토리 클론
 
 ```shell
-git clone https://github.com/huketo/simple-storage.git
+git clone https://github.com/huketo/simple-storage-contract.git
 cd simple-storage
 ```
 
